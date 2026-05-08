@@ -1,0 +1,17 @@
+.{
+    .name = .vapoursynth_dfttest_static,
+    .version = "7.0.0-bc5e018-1",
+    .dependencies = .{
+        .dfttest = .{
+            .url = "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-DFTTest/archive/bc5e0186a7f309556f20a8e9502f2238e39179b8.tar.gz",
+            .hash = "N-V-__8AAA3pGwBzeIzimGwAFrzGtiHjoD9Te5irt5NSp07h",
+        },
+        .fftw = .{
+            .url = "git+https://github.com/adworacz/fftw.git?ref=v3.3.11-2#579b516e6b39a2a96200d248fc3c96d1ad7d9841",
+            .hash = "fftw-3.3.11-2-EjV1I17WAgD0Lnb_BKT51TNd_56-eY4NBOPHO2IH_WHZ",
+        },
+    },
+    .minimum_zig_version = "0.15.2",
+    .paths = .{""},
+    .fingerprint = 0xba45656ba3d8fca6,
+}
